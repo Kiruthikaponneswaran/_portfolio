@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kiruthika Ponneswaran | Property Consultant, Abu Dhabi</title>
+<meta name="description" content="Client-focused property consultant in Abu Dhabi. 50+ UAE clients supported, analytical with numbers, ready to start immediately.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#0A1A3F; --deep:#06112B; --gold:#B8923A; --gold-l:#E2C77F; --paper:#FFFFFF; --mist:#F3F5F9;
+  --text:#2B3552; --line:#DCE1EC;
+  --serif:"Cormorant Garamond","Palatino Linotype",Georgia,serif;
+  --sans:"Jost","Helvetica Neue",system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--mist);color:var(--text);font-family:var(--sans);font-size:17px;line-height:1.7}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+h1,h2,h3{font-family:var(--serif);color:var(--navy);line-height:1.1;margin:0;font-weight:600}
+h2{font-size:clamp(2rem,4vw,2.7rem);margin-bottom:.5rem}
+h2::after{content:"";display:block;width:56px;height:2px;background:var(--gold);margin-top:12px}
+p{margin:0 0 1rem}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+section{padding:64px 0}
+.lead{max-width:60ch;margin:18px 0 30px}
+
+/* nav */
+nav{position:sticky;top:0;z-index:5;background:var(--deep);border-bottom:1px solid rgba(226,199,127,.35)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:12px;padding-bottom:12px}
+.logo{font-family:var(--serif);font-weight:700;font-size:1.35rem;color:var(--gold-l);text-decoration:none;letter-spacing:.02em}
+nav ul{display:flex;gap:4px;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+nav ul a{display:block;padding:6px 12px;text-decoration:none;font-size:.92rem;color:#D8DFEE}
+nav ul a:hover{color:var(--gold-l)}
+
+/* buttons */
+.btn{display:inline-block;padding:13px 26px;border-radius:2px;font-weight:500;font-size:1rem;letter-spacing:.03em;text-decoration:none;border:1px solid var(--gold);transition:background .2s,color .2s}
+.btn.primary{background:var(--gold);color:var(--deep)}
+.btn.primary:hover{background:var(--gold-l)}
+.btn.ghost{color:var(--gold-l)}
+.btn.ghost:hover{background:rgba(226,199,127,.12)}
+.btn.dark{color:var(--navy);border-color:var(--navy)}
+.btn.dark:hover{background:var(--navy);color:#fff}
+
+/* hero */
+.hero{background:linear-gradient(160deg,var(--deep),var(--navy));color:#D5DCEC;padding:70px 0 80px;border-bottom:4px solid var(--gold)}
+.hero .wrap{display:grid;grid-template-columns:1.1fr 1fr;gap:44px;align-items:start}
+.hero .tag{color:var(--gold-l);font-size:.95rem;margin-bottom:16px;letter-spacing:.04em}
+h1{font-size:clamp(2.8rem,6.4vw,4.6rem);color:#fff;margin-bottom:12px;font-weight:600}
+.role{font-family:var(--serif);font-size:1.5rem;color:var(--gold-l);margin-bottom:18px;font-weight:500}
+.hero p{max-width:52ch}
+.hero strong{color:#fff;font-weight:500}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+
+/* calculator */
+.calc{background:var(--paper);border:1px solid var(--gold);border-top:4px solid var(--gold);padding:26px;color:var(--text);box-shadow:0 18px 40px rgba(0,0,0,.3)}
+.calc h2{font-size:1.9rem}
+.calc h2::after{margin-top:8px}
+.calc small{display:block;margin:12px 0 16px}
+.fields{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+label{display:block;font-weight:500;font-size:.85rem;color:var(--navy)}
+input{width:100%;margin-top:4px;padding:9px 11px;border:1px solid var(--line);border-radius:2px;font:inherit;color:var(--navy);background:var(--mist)}
+input:focus{outline:2px solid var(--gold);background:#fff}
+.results{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:18px}
+.res{background:var(--navy);padding:14px 8px;text-align:center}
+.res b{display:block;font-family:var(--serif);font-size:1.85rem;color:var(--gold-l);line-height:1.1;font-weight:600}
+.res span{font-size:.8rem;color:#C8D1E6}
+.note{font-size:.85rem;margin:12px 0 0}
+
+/* facts */
+.facts{display:grid;grid-template-columns:repeat(4,1fr);gap:0;background:var(--paper);border:1px solid var(--line)}
+.fact{padding:30px 18px;text-align:center;border-right:1px solid var(--line)}
+.fact:last-child{border-right:0}
+.fact b{display:block;font-family:var(--serif);font-size:3rem;color:var(--gold);line-height:1;font-weight:600}
+.fact span{display:block;margin-top:8px;font-size:.95rem}
+
+/* steps */
+.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,1fr);gap:16px;counter-reset:s}
+.steps li{counter-increment:s;background:var(--paper);padding:22px 18px;border-top:3px solid var(--gold)}
+.steps li::before{content:counter(s);font-family:var(--serif);font-size:2.2rem;color:var(--gold);display:block;line-height:1;margin-bottom:8px;font-weight:600}
+.steps b{font-family:var(--serif);color:var(--navy);display:block;font-size:1.3rem;font-weight:600}
+.steps span{font-size:.93rem;line-height:1.5;display:block}
+
+/* uae band */
+.band{background:var(--navy);color:#D5DCEC}
+.band h2{color:#fff}
+.band .wrap{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.band strong{color:var(--gold-l);font-weight:500}
+.band ul{margin:0;padding:0;list-style:none}
+.band li{padding:12px 0 12px 30px;position:relative;border-bottom:1px solid rgba(226,199,127,.25)}
+.band li::before{content:"";position:absolute;left:2px;top:22px;width:9px;height:9px;background:var(--gold);transform:rotate(45deg)}
+
+/* cards */
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{background:var(--paper);padding:28px 24px;border:1px solid var(--line);border-top:3px solid var(--gold)}
+.card h3{font-size:1.5rem;margin-bottom:8px}
+.card p{margin:0}
+
+/* contact */
+.contact .box{background:linear-gradient(160deg,var(--deep),var(--navy));border:1px solid var(--gold);padding:54px 24px;text-align:center;color:#D5DCEC}
+.contact h2{color:#fff}
+.contact h2::after{margin:12px auto 0}
+.contact .cta{justify-content:center;margin-top:26px}
+footer{text-align:center;padding:10px 0 42px;font-size:.9rem}
+
+@media (max-width:900px){
+  .hero .wrap,.band .wrap{grid-template-columns:1fr}
+  .facts{grid-template-columns:1fr 1fr}
+  .fact:nth-child(2){border-right:0}
+  .fact:nth-child(-n+2){border-bottom:1px solid var(--line)}
+  .grid{grid-template-columns:1fr 1fr}
+  .steps{grid-template-columns:1fr 1fr}
+}
+@media (max-width:560px){
+  .grid,.steps,.fields,.results,.facts{grid-template-columns:1fr}
+  .fact{border-right:0;border-bottom:1px solid var(--line)}
+  nav ul{display:none}
+  section{padding:46px 0}
+  .hero{padding:48px 0 56px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a class="logo" href="#top">Kiruthika Ponneswaran</a>
+    <ul>
+      <li><a href="#numbers">ROI calculator</a></li>
+      <li><a href="#approach">Approach</a></li>
+      <li><a href="#uae">UAE clients</a></li>
+      <li><a href="#skills">Strengths</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <div>
+      <p class="tag">Abu Dhabi, UAE &nbsp;|&nbsp; Available immediately</p>
+      <h1>Kiruthika Ponneswaran</h1>
+      <p class="role">Property Consultant | Client Relations and Sales Support</p>
+      <p>I advise clients with clear numbers, honest guidance and consistent follow-up. For 3+ years I have worked directly with business clients, including <strong>50+ clients in the UAE</strong> and <strong>Castle IT Solutions in Dubai</strong>.</p>
+      <div class="cta">
+        <a class="btn primary" href="https://wa.me/971553155369">WhatsApp me</a>
+        <a class="btn ghost" href="Kiruthika_Ponneswaran_Property_Consultant_Resume_UAE.pdf">Download resume</a>
+      </div>
+    </div>
+
+    <div class="calc" id="numbers">
+      <h2>ROI calculator</h2>
+      <small>This is how I explain a property’s return to a client. Change any figure.</small>
+      <div class="fields">
+        <label>Property price (AED)<input id="price" type="number" min="0" value="1200000" inputmode="numeric"></label>
+        <label>Yearly rent (AED)<input id="rent" type="number" min="0" value="84000" inputmode="numeric"></label>
+        <label>Yearly costs (AED)<input id="cost" type="number" min="0" value="12000" inputmode="numeric"></label>
+        <label>Price growth per year (%)<input id="growth" type="number" step="0.5" value="4" inputmode="decimal"></label>
+        <label>Years held<input id="years" type="number" min="1" max="30" value="5" inputmode="numeric"></label>
+      </div>
+      <div class="results" aria-live="polite">
+        <div class="res"><b id="gross">-</b><span>Gross yield</span></div>
+        <div class="res"><b id="net">-</b><span>Net yield</span></div>
+        <div class="res"><b id="roi">-</b><span id="roiLabel">Total ROI</span></div>
+      </div>
+      <p class="note" id="gain"></p>
+      <p class="note">Sample figures to explain the maths, not a promise of returns. Costs include service charges and upkeep.</p>
+    </div>
+  </div>
+</header>
+
+<section>
+  <div class="wrap">
+    <h2>Experience in numbers</h2>
+    <p class="lead">Real work with real clients, now applied to property.</p>
+    <div class="facts">
+      <div class="fact"><b>50+</b><span>UAE clients supported from onboarding to ongoing help</span></div>
+      <div class="fact"><b>10,000+</b><span>people use the sales and finance ERP I helped build</span></div>
+      <div class="fact"><b>~10,000</b><span>students trained as a placement mentor</span></div>
+      <div class="fact"><b>3+</b><span>years working directly with business clients</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="approach" style="padding-top:0">
+  <div class="wrap">
+    <h2>My client approach</h2>
+    <p class="lead">Five steps, in this order, with every client.</p>
+    <ol class="steps">
+      <li><b>Listen</b><span>Budget, goals, timeline and questions.</span></li>
+      <li><b>Shortlist</b><span>Only options that fit what you told me.</span></li>
+      <li><b>Show the numbers</b><span>Yield, costs and payment plan on one page.</span></li>
+      <li><b>Follow up</b><span>A call or message at every stage.</span></li>
+      <li><b>Stay in touch</b><span>After-sales support until everything is settled.</span></li>
+    </ol>
+  </div>
+</section>
+
+<section class="band" id="uae">
+  <div class="wrap">
+    <div>
+      <h2>Supporting UAE clients</h2>
+      <p style="margin-top:18px">I gave live production support to <strong>50+ clients in the UAE</strong>, including <strong>Castle IT Solutions in Dubai</strong>. When a client’s system stopped, I found the cause, explained the fix in plain words, and stayed on until the work was running again.</p>
+      <p>I bring the same habit to property: a calm answer, a clear next step and a follow-up.</p>
+    </div>
+    <ul>
+      <li>Setup and onboarding for new clients</li>
+      <li>Live support when something goes wrong</li>
+      <li>Simple explanations, no jargon</li>
+      <li>Follow-ups until the issue is closed</li>
+      <li>Calm under pressure, with several deadlines at once</li>
+    </ul>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="wrap">
+    <h2>Professional strengths</h2>
+    <p class="lead">Sales sense, careful thinking and a mentor’s patience.</p>
+    <div class="grid">
+      <div class="card"><h3>Client relations</h3><p>Requirement gathering, relationship building and honest advice that fits the client’s budget.</p></div>
+      <div class="card"><h3>Sales and payments</h3><p>I built the Sales, Finance, Purchase and Accounts modules of an ERP, so I understand how enquiries, orders, invoices and payments flow.</p></div>
+      <div class="card"><h3>Analytical thinking</h3><p>I break a problem into steps, test the logic and find the root cause. The same method applies to yields, costs and payment plans.</p></div>
+      <div class="card"><h3>Mentoring</h3><p>As a Placement Mentor I trained almost 10,000 students in aptitude and soft skills, and later mentored 2 interns.</p></div>
+      <div class="card"><h3>Communication</h3><p>Clear English, careful listening, and updates by email or WhatsApp before clients have to ask.</p></div>
+      <div class="card"><h3>Target-driven</h3><p>A quick learner who masters new projects, areas and markets fast, and is ready to start now.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact" style="padding-top:0">
+  <div class="wrap">
+    <div class="box">
+      <h2>Let’s discuss your next property</h2>
+      <p style="margin-top:18px">Based in Abu Dhabi, on a UAE Job Seeker Visa, and available immediately.</p>
+      <div class="cta">
+        <a class="btn primary" href="tel:+971553155369">Call +971 55 315 5369</a>
+        <a class="btn ghost" href="https://wa.me/971553155369">WhatsApp</a>
+        <a class="btn ghost" href="mailto:kiruthikaponneswaran3027@gmail.com">Email</a>
+        <a class="btn ghost" href="https://linkedin.com/in/kiruthika-ponneswaran-72b16422a">LinkedIn</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>&copy; 2026 Kiruthika Ponneswaran &middot; Abu Dhabi, UAE</footer>
+
+<script>
+(function(){
+  var $ = function(id){ return document.getElementById(id); };
+  var aed = new Intl.NumberFormat("en-AE", {maximumFractionDigits:0});
+  function pct(n){ return (isFinite(n) ? n.toFixed(1) : "-") + "%"; }
+  function calc(){
+    var price = parseFloat($("price").value) || 0;
+    var rent = parseFloat($("rent").value) || 0;
+    var cost = parseFloat($("cost").value) || 0;
+    var g = (parseFloat($("growth").value) || 0) / 100;
+    var years = Math.max(1, Math.min(30, parseInt($("years").value, 10) || 1));
+    if(price <= 0){ $("gross").textContent = $("net").textContent = $("roi").textContent = "-"; $("gain").textContent = ""; return; }
+    var income = (rent - cost) * years;
+    var growth = price * (Math.pow(1 + g, years) - 1);
+    $("gross").textContent = pct(rent / price * 100);
+    $("net").textContent = pct((rent - cost) / price * 100);
+    $("roi").textContent = pct((income + growth) / price * 100);
+    $("roiLabel").textContent = years + "-year total ROI";
+    $("gain").textContent = "Over " + years + " years: AED " + aed.format(income) + " net rent + AED " + aed.format(growth) + " price growth.";
+  }
+  ["price","rent","cost","growth","years"].forEach(function(id){ $(id).addEventListener("input", calc); });
+  calc();
+})();
+</script>
+</body>
+</html>
